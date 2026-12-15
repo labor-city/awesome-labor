@@ -1,39 +1,28 @@
-# Awesome labor.city [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Labor City
 
-A curated list of projects and residents of labor.city.
+[![Labor City](https://raw.githubusercontent.com/labor-city/.github/main/profile/assets/labor-city.svg)](https://labor.city/)
 
-## Contents
+A curated collection of independent games, experiments and creative tools.
 
-- [Official](#official)
-- [Buildings](#buildings)
-- [Tools](#tools)
-- [Community](#community)
+## The Arcade — playable worlds
 
-## Official
+- [Numora](https://labor.city/numora/) — a relaxing mathematical puzzle. [Play the web prototype](https://labor.city/numora/play/).
 
-- [labor.city](https://labor.city) — The interactive pixel art city for developers
-- [City Playground](https://play.labor.city) — Build and customize your pixel art building
+## The Lab — experiments
 
-## Buildings
+- Project Geometry — concept exploration.
+- Project Dungeon — possible dungeon crawler collaboration; discovery only.
 
-*Your project could be here! Build your pixel art building at [labor.city](https://labor.city).*
+## The Forge — creative technology
 
-## Tools
+- [City platform](https://github.com/labor-city/city) — official website and existing isometric renderer workspace.
+- [RFCs](https://github.com/labor-city/rfcs) — architecture proposals.
+- [Brand](https://github.com/labor-city/brand) — visual identity.
 
-*Tools and utilities built by the community.*
+## The Commons
 
-## Community
-
-*Community resources, tutorials, and showcases.*
-
----
-
-## Contributing
-
-Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first.
+The community is taking shape. No public game-submission portal yet. To propose an addition, follow [CONTRIBUTING.md](CONTRIBUTING.md). List verified projects, distinguish concepts from releases and respect creator consent.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-
-To the extent possible under law, the authors have waived all copyright and related or neighboring rights to this work.
+CC0; see [LICENSE](LICENSE).
